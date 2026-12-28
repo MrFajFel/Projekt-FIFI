@@ -1,0 +1,38 @@
+QWidget {
+    background-color: #1e1e1e;
+    color: #ffffff;
+}
+
+QLabel {
+    background: transparent;
+}
+
+QLineEdit, QPushButton {
+    background-color: #2d2d2d;
+    border: 1px solid #444444;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+QPushButton:hover {
+    background-color: #3a3a3a;
+}
+
+
+QFrame#titleBar {
+     border-image: url("Photos/clear-sky.jpg");
+}
+QFrame#titleBar QPushButton {
+    background-color: #2d2d2d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 10px;
+}
+
+QFrame#temperatureLabel {
+    background-color: rgba(0, 0, 0, 140);
+    color: white;
+    border-radius: 8px;
+    
+}
