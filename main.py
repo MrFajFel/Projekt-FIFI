@@ -29,17 +29,8 @@ class Myform(QDialog):
         #moj customowy bar :)
         self.ui.titleBar.installEventFilter(self)
 
-        # style = """
-        #     QFrame#titleBar { border-image: url("Photos/clear-sky.jpg"); }
-        #     QFrame#titleBar QPushButton {
-        #         background-color: #2d2d2d;
-        #         color: white;
-        #         border: none;
-        #         border-radius: 4px;
-        #         padding: 4px 10px;
-        #     }
-        #     """
-        # self.ui.titleBar.setStyleSheet(style)
+        
+        
 
 
         self.show()
@@ -85,12 +76,12 @@ class Myform(QDialog):
             data = get_weather(location)
 
             # Wyświetlamy dane w interfejsie
-            self.ui.temperatureLabel.setText(f'{int(data["temperature"])} °C')
-            self.ui.rainLabel.setText(f'Rain: {data["rain"]} mm')
-            self.ui.snowLabel.setText(f'Snow: {data["snow"]} cm')
-            self.ui.windLabel.setText(f'Wind Speed: {data["wind"]} km/h')
-            self.ui.pressureLabel.setText(f'Pressure: {data["pressure"]} hPa')
-            self.ui.humidityLabel.setText(f'Humidity: {data["humidity"]}%')
+            self.ui.temperatureLabel.setText(f'{int(data["temperature"])} °C ')
+            self.ui.rainLabel.setText(f'Rain: {data["rain"]} mm 🌦️')
+            self.ui.snowLabel.setText(f'Snow: {data["snow"]} cm 🌨️')
+            self.ui.windLabel.setText(f'Wind Speed: {data["wind"]} km/h 🍃')
+            self.ui.pressureLabel.setText(f'Pressure: {data["pressure"]} hPa 🕛')
+            self.ui.humidityLabel.setText(f'Humidity: {data["humidity"]}% 💧')
             self.ui.locationLabel.setText(f'{data["location"].title()}, Time: {data["time"]}')
             self.ui.mainWeatherLabel.setText(f'{data["conditions"]}')
 

@@ -2,6 +2,10 @@ QWidget {
     background-color: #1e1e1e;
     color: #ffffff;
 }
+QFrame#mainWeatherPhoto {
+    border-image: url("Photos/default-sky.jpg");
+    border-radius: 20%;
+}
 
 QLabel {
     background: transparent;
@@ -30,7 +34,7 @@ QFrame#titleBar QPushButton {
     padding: 4px 10px;
 }
 
-QFrame#temperatureLabel {
+QFrame#temperatureLabel, QFrame#mainWeatherLabel, QFrame#locationLabel {
     background-color: rgba(0, 0, 0, 140);
     color: white;
     border-radius: 8px;
