@@ -1,3 +1,4 @@
+import os
 import sys
 
 from PyQt6.QtWidgets import QDialog, QApplication, QMessageBox
@@ -6,6 +7,15 @@ from pathlib import Path
 
 from weather_api import get_weather
 from layout import Ui_Dialog
+
+
+if getattr(sys, "frozen", False):      # uruchomione jako .exe
+    BASE_DIR = Path(sys.executable).parent
+else:                                  # uruchomione jako .py
+    BASE_DIR = Path(__file__).parent
+
+os.chdir(BASE_DIR)
+
 
 
 class Myform(QDialog):
@@ -28,10 +38,6 @@ class Myform(QDialog):
         self.ui.submitButton.clicked.connect(self.get_users_weather)
         #moj customowy bar :)
         self.ui.titleBar.installEventFilter(self)
-
-        
-        
-
 
         self.show()
 
@@ -86,14 +92,14 @@ class Myform(QDialog):
             self.ui.mainWeatherLabel.setText(f'{data["conditions"]}')
 
 
-            match data["conditions"]:
-                case "Clear":
+            match data["conditions"].lower():
+                case "clear":
                     photo = "Photos/clear-sky.jpg"
-                case "Rainy":
+                case "rainy":
                     photo = "Photos/rainy-sky.jpg"
-                case "Snow":
+                case "snow":
                     photo = "Photos/snowy-sky.jpg"
-                case "Fog":
+                case "fog":
                     photo = "Photos/fog.jpg"
                 case _:
                     photo = "Photos/others.jpg"
@@ -116,7 +122,8 @@ class Myform(QDialog):
 if __name__ == "__main__":
     app = QApplication(sys.argv)
     app.setStyle("Fusion") 
-    qss = Path(__file__).parent / "style.qss"
-    app.setStyleSheet(qss.read_text(encoding="utf-8"))
+    app.setStyleSheet((BASE_DIR / "style.qss").read_text(encoding="utf-8"))
+    # qss = Path(__file__).parent / "style.qss"
+    # app.setStyleSheet(qss.read_text(encoding="utf-8"))
     window = Myform()
     sys.exit(app.exec())
