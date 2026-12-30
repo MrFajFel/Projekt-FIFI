@@ -1,0 +1,49 @@
+QFrame#mainWeatherPhoto {
+    border-image: url("Photos/default-sky.jpg");
+    border-radius: 20%;
+}
+
+QLabel {
+    background: transparent;
+}
+
+QLineEdit, QPushButton {
+    background-color: #2d2d2d;
+    border: 1px solid #444444;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+QPushButton:hover {
+    background-color: #3a3a3a;
+}
+
+
+QFrame#titleBar {
+     border-image: url("Photos/clear-sky.jpg");
+}
+QFrame#titleBar {
+    background-color: #2d2d2d;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 10px;
+}
+QLabel#titleLabel{
+    color: white;
+}
+
+QFrame#temperatureLabel, QFrame#mainWeatherLabel, QFrame#locationLabel {
+    background-color: rgba(0, 0, 0, 140);
+    color: white;
+    border-radius: 8px;
+    
+}
+QPushButton#exitButton {
+    color: #EF2E3F;
+
+}
+
+QPushButton#exitButton:hover {
+    background-color: #e53935;
+    color: white;
+}

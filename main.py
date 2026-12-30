@@ -5,6 +5,7 @@ from PyQt6.QtWidgets import QDialog, QApplication, QMessageBox
 from PyQt6.QtCore import Qt, QEvent
 from pathlib import Path
 
+
 from weather_api import get_weather
 from layout import Ui_Dialog
 
@@ -31,14 +32,14 @@ class Myform(QDialog):
 
         self.ui.exitButton.clicked.connect(self.close)
         self.ui.hideButton.clicked.connect(self.showMinimized)
-        # Nie chce focusa stalego
+        # nie chce focusa stalego
         self.ui.exitButton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         self.ui.hideButton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
-        # Przycisk wyszukiwania pogody
+        # przycisk wyszukiwania pogody
         self.ui.submitButton.clicked.connect(self.get_users_weather)
-        #moj customowy bar :)
+        # moj customowy bar :)
         self.ui.titleBar.installEventFilter(self)
-
+        
         self.show()
 
 
@@ -67,7 +68,7 @@ class Myform(QDialog):
 
     def get_users_weather(self):
 
-        # Pobieramy tekst wpisany przez użytkownika
+        # pobieramy tekst wpisany przez użytkownika
         location = self.ui.locationEdit.text().strip()
 
         if not location:
@@ -78,19 +79,55 @@ class Myform(QDialog):
             return
 
         try:
-            # Wywołujemy funkcję z weather_api.py
+            # wywołuje funkcję z weather_api.py
             data = get_weather(location)
 
-            # Wyświetlamy dane w interfejsie
-            self.ui.temperatureLabel.setText(f'{int(data["temperature"])} °C ')
-            self.ui.rainLabel.setText(f'Rain: {data["rain"]} mm 🌦️')
-            self.ui.snowLabel.setText(f'Snow: {data["snow"]} cm 🌨️')
-            self.ui.windLabel.setText(f'Wind Speed: {data["wind"]} km/h 🍃')
-            self.ui.pressureLabel.setText(f'Pressure: {data["pressure"]} hPa 🕛')
-            self.ui.humidityLabel.setText(f'Humidity: {data["humidity"]}% 💧')
-            self.ui.locationLabel.setText(f'{data["location"].title()}, Time: {data["time"]}')
-            self.ui.mainWeatherLabel.setText(f'{data["conditions"]}')
+            # wyświetlam dane w interfejsie
+            location = data["location"].title()
 
+
+            self.ui.temperatureLabel.setText(f'{round(data["temperature"])} °C ')
+            self.ui.rainLabel.setText(f' {data["rain"]} mm ')
+            self.ui.snowLabel.setText(f' {data["snow"]} cm ')
+            self.ui.windLabel.setText(f' {data["wind"]} km/h ')
+            self.ui.pressureLabel.setText(f'{data["pressure"]} hPa ')
+            self.ui.humidityLabel.setText(f' {data["humidity"]}%')
+            self.ui.locationLabel.setText(f'<div style="line-height:80%;">{location}</div>')
+            self.ui.timeLabel.setText(f'Time: {data["time"][:-3]}')
+            self.ui.mainWeatherLabel.setText(f'{data["conditions"]}')
+            self.ui.feelLabel.setText(f' {round(data["feelslike"])} °C')
+            self.ui.maxmintemperatureLabel.setText(f'  min.{round(data["tempmin"])} max.{round(data["tempmax"])}')
+
+
+            tmp = round(data["feelslike"])
+
+            if tmp <= 0:
+                color = "#2B4C8C"    
+            elif tmp <= 8:
+                color = "#1F6FA8"      
+            elif tmp <= 15:
+                color = "#1F8A8A"      
+            elif tmp <= 22:
+                color = "#4C8C4A"      
+            elif tmp <= 28:
+                color = "#C7771E"      
+            else:
+                color = "#A82A2A"      
+
+            self.ui.frameFeel.setStyleSheet(
+                f"QFrame#frameFeel {{ background-color: {color}; border-radius: 20px; }}")
+            
+            hm = data["humidity"]
+
+            if hm < 40:
+                color = "#B8862E"      
+            elif hm <= 70:
+                color = "#2E8B8B"      
+            else:
+                color = "#2F5F9E"      
+
+            self.ui.frameHumidity.setStyleSheet(
+                f"QFrame#frameHumidity {{ background-color: {color}; border-radius: 20px; }}")
 
             match data["conditions"].lower():
                 case "clear":
@@ -123,7 +160,5 @@ if __name__ == "__main__":
     app = QApplication(sys.argv)
     app.setStyle("Fusion") 
     app.setStyleSheet((BASE_DIR / "style.qss").read_text(encoding="utf-8"))
-    # qss = Path(__file__).parent / "style.qss"
-    # app.setStyleSheet(qss.read_text(encoding="utf-8"))
     window = Myform()
     sys.exit(app.exec())
