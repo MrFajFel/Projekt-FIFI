@@ -117,6 +117,10 @@ class Myform(QDialog):
 
     def get_users_weather(self):
 
+        self.clickFavoritesCount = 0
+        style = f'QLabel#favoritesLabel {{border-image: url("Photos/emptyHeart.png");}} QLabel#favoritesLabel:hover {{border-image: url("Photos/Heart.png");}}'
+        self.ui.favoritesLabel.setStyleSheet(style)
+
         # pobieramy tekst wpisany przez użytkownika
         location = self.ui.locationEdit.text().strip()
         
