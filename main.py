@@ -4,7 +4,8 @@ import sys
 from PyQt6.QtWidgets import QDialog, QApplication, QMessageBox
 from PyQt6.QtCore import Qt, QEvent
 from pathlib import Path
-from PyQt6.QtGui import QIcon,QPixmap
+from PyQt6.QtGui import QIcon
+
 
 
 from weather_api import get_weather
@@ -42,6 +43,11 @@ class Myform(QDialog):
         # moj customowy bar :)
         self.ui.titleBar.installEventFilter(self)
         self.ui.favoritesLabel.installEventFilter(self)
+
+        path = Path("FavoriteCity.txt")
+
+        if not path.exists():
+            path.write_text("", encoding="utf-8") 
         
         with open("FavoriteCity.txt","r",encoding="utf-8") as file:
             fav_location = file.readline()
@@ -67,7 +73,6 @@ class Myform(QDialog):
             if event.type() == QEvent.Type.MouseButtonPress:
                 if event.button() == Qt.MouseButton.LeftButton:
                     if self.clickFavoritesCount == 0:
-                        self.clickFavoritesCount = 1
                         text = self.ui.locationLabel.text()
                         location = text.removeprefix('<div style="line-height:80%;">').removesuffix('</div>')
                         print(location)
@@ -76,6 +81,7 @@ class Myform(QDialog):
                                 file.write(location)
                                 style = f'QLabel#favoritesLabel {{border-image: url("Photos/Heart.png");}} QLabel#favoritesLabel:hover {{border-image: url("Photos/emptyHeart.png");}}'
                                 self.ui.favoritesLabel.setStyleSheet(style)
+                                self.clickFavoritesCount = 1
                                 file.close
         
                         else:
