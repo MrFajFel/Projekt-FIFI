@@ -1,3 +1,7 @@
+QDialog{
+    background-color: #2d2d2d;
+}
+
 QFrame#mainWeatherPhoto {
     border-image: url("Photos/default-sky.jpg");
     border-radius: 20%;
@@ -5,6 +9,7 @@ QFrame#mainWeatherPhoto {
 
 QLabel {
     background: transparent;
+    color: white;
 }
 
 QLineEdit, QPushButton {
@@ -17,33 +22,139 @@ QLineEdit, QPushButton {
 QPushButton:hover {
     background-color: #3a3a3a;
 }
+QPushButton#submitButton{
+    color: white;
+}
+
+
 
 
 QFrame#titleBar {
-     border-image: url("Photos/clear-sky.jpg");
+    background-color: qlineargradient(
+        x1:0, y1:0, x2:1, y2:0,
+        stop:0 #1F3A6E,
+        stop:0.5 #2F6FAE,
+        stop:1 #6FA8DC
+    );
+    border-bottom: 2px solid #444444;
 }
-QFrame#titleBar {
-    background-color: #2d2d2d;
-    border: none;
-    border-radius: 4px;
-    padding: 4px 10px;
-}
+
+
 QLabel#titleLabel{
     color: white;
 }
+QFrame#frameRain, QFrame#frameSnow,QFrame#frameHumidity, QFrame#frameWind, QFrame#framePressure, QFrame#frameWind, QFrame#frameFeel {
+    border: none;
+}
+QLineEdit#locationEdit{
+    color:white;
+}
 
-QFrame#temperatureLabel, QFrame#mainWeatherLabel, QFrame#locationLabel {
-    background-color: rgba(0, 0, 0, 140);
+QFrame#temperatureLabel, QFrame#mainWeatherLabel, QFrame#locationLabel, QFrame#timeLabel, QFrame#maxmintemperatureLabel {
+    background-color: rgba(50, 50, 50, 140);
     color: white;
     border-radius: 8px;
-    
+    padding: 5%;
 }
+
+QPushButton#hideButton, QPushButton#exitButton{
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    margin: 1px;
+}
+
+QPushButton#hideButton{
+    color: white;
+}
+QPushButton#hideButton:hover{
+    background-color: rgb(192, 189, 189);
+}
+
 QPushButton#exitButton {
     color: #EF2E3F;
-
 }
 
 QPushButton#exitButton:hover {
     background-color: #e53935;
     color: white;
+}
+
+QFrame#snowFrameTitle, QFrame#rainFrameTitle, QFrame#feelFrameTitle, QFrame#humidityFrameTitle, QFrame#pressureFrameTitle, QFrame#windFrameTitle {
+    background-color: rgba(100, 100, 100, 140);
+    border-radius: 20%;
+}
+QLabel#snowLabel{
+    color:#2d2d2d;
+}
+
+
+/* Gradienty */
+
+
+QFrame#frameWind {
+    background-color: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #7FBFA9,
+        stop:0.5 #4E8C7A,
+        stop:1 #2F5A4E
+    );
+    border-radius: 20px;
+}
+
+
+QFrame#framePressure {
+    background-color: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #9B8ABF,
+        stop:0.5 #6F5F8F,
+        stop:1 #463A63
+    );
+    border-radius: 20px;
+}
+
+
+
+
+QFrame#frameSnow {
+    background-color: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #FFFAFA,
+        stop:0.5 #DCEAF5,
+        stop:1 #A9C6E0
+    );
+    border-radius: 20px;
+}
+
+
+
+QFrame#frameRain {
+    background-color: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #C0D1E3,
+        stop:0.5 #8FAFCF,
+        stop:1 #5A7FA8
+    );
+    border-radius: 20px;
+}
+
+
+QFrame#frameFeel {
+    background-color: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #2F6FAE,
+        stop:0.5 #7A5C9E,
+        stop:1 #C4546A
+    );
+    border-radius: 20px;
+}
+
+QFrame#frameHumidity{
+    background-color: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #B8862E,
+        stop:0.5 #2E8B8B,
+        stop:1 #2F5F9E
+    );
+    border-radius: 20px;
 }

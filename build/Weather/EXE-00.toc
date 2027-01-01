@@ -2,8 +2,7 @@
  False,
  False,
  False,
- 'D:\\AAA STUDIA\\python '
- 'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\images\\icon-windowed.ico',
+ ['D:\\AAA STUDIA\\python zadania\\Projekt\\Photos/appicon.ico'],
  None,
  False,
  False,
@@ -83,65 +82,65 @@
   ('python314.dll',
    'C:\\Users\\fifi\\AppData\\Local\\Programs\\Python\\Python314\\python314.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qico.dll',
+  ('PyQt6\\Qt6\\bin\\opengl32sw.dll',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qico.dll',
-   'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qsvg.dll',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qsvg.dll',
-   'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qgif.dll',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qgif.dll',
-   'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\generic\\qtuiotouchplugin.dll',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\generic\\qtuiotouchplugin.dll',
-   'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qwebp.dll',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qwebp.dll',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\opengl32sw.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\plugins\\platforms\\qoffscreen.dll',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qoffscreen.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\iconengines\\qsvgicon.dll',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\iconengines\\qsvgicon.dll',
-   'BINARY'),
   ('PyQt6\\Qt6\\plugins\\platforms\\qminimal.dll',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qminimal.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qtga.dll',
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qgif.dll',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qtga.dll',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qgif.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\plugins\\imageformats\\qicns.dll',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qicns.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qjpeg.dll',
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qico.dll',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qjpeg.dll',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qico.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\plugins\\imageformats\\qtiff.dll',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qtiff.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\plugins\\imageformats\\qwbmp.dll',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qwbmp.dll',
-   'BINARY'),
   ('PyQt6\\Qt6\\plugins\\platforms\\qwindows.dll',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\platforms\\qwindows.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\bin\\opengl32sw.dll',
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qtga.dll',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\opengl32sw.dll',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qtga.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\generic\\qtuiotouchplugin.dll',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\generic\\qtuiotouchplugin.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qwbmp.dll',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qwbmp.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\iconengines\\qsvgicon.dll',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\iconengines\\qsvgicon.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qjpeg.dll',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qjpeg.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qwebp.dll',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qwebp.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\plugins\\imageformats\\qsvg.dll',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\plugins\\imageformats\\qsvg.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\plugins\\styles\\qmodernwindowsstyle.dll',
    'D:\\AAA STUDIA\\python '
@@ -189,10 +188,6 @@
   ('_wmi.pyd',
    'C:\\Users\\fifi\\AppData\\Local\\Programs\\Python\\Python314\\DLLs\\_wmi.pyd',
    'EXTENSION'),
-  ('PyQt6\\QtGui.pyd',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\QtGui.pyd',
-   'EXTENSION'),
   ('PyQt6\\sip.cp314-win_amd64.pyd',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\sip.cp314-win_amd64.pyd',
@@ -205,6 +200,10 @@
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\charset_normalizer\\md.cp314-win_amd64.pyd',
    'EXTENSION'),
+  ('PyQt6\\QtGui.pyd',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\QtGui.pyd',
+   'EXTENSION'),
   ('PyQt6\\QtCore.pyd',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\QtCore.pyd',
@@ -216,17 +215,16 @@
   ('VCRUNTIME140.dll',
    'C:\\Users\\fifi\\AppData\\Local\\Programs\\Python\\Python314\\VCRUNTIME140.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\bin\\Qt6Gui.dll',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Gui.dll',
-   'BINARY'),
   ('PyQt6\\Qt6\\bin\\Qt6Core.dll',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Core.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\bin\\Qt6Svg.dll',
+  ('PyQt6\\Qt6\\bin\\Qt6Gui.dll',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Svg.dll',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Gui.dll',
+   'BINARY'),
+  ('VCRUNTIME140_1.dll',
+   'C:\\Users\\fifi\\AppData\\Local\\Programs\\Python\\Python314\\VCRUNTIME140_1.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\bin\\MSVCP140.dll',
    'D:\\AAA STUDIA\\python '
@@ -236,8 +234,9 @@
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Network.dll',
    'BINARY'),
-  ('VCRUNTIME140_1.dll',
-   'C:\\Users\\fifi\\AppData\\Local\\Programs\\Python\\Python314\\VCRUNTIME140_1.dll',
+  ('PyQt6\\Qt6\\bin\\Qt6Svg.dll',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\Qt6Svg.dll',
    'BINARY'),
   ('PyQt6\\Qt6\\bin\\Qt6Widgets.dll',
    'D:\\AAA STUDIA\\python '
@@ -259,10 +258,6 @@
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\MSVCP140_2.dll',
    'BINARY'),
-  ('PyQt6\\Qt6\\bin\\MSVCP140_1.dll',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\MSVCP140_1.dll',
-   'BINARY'),
   ('PyQt6\\Qt6\\bin\\VCRUNTIME140.dll',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\VCRUNTIME140.dll',
@@ -270,6 +265,10 @@
   ('PyQt6\\Qt6\\bin\\VCRUNTIME140_1.dll',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('PyQt6\\Qt6\\bin\\MSVCP140_1.dll',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\bin\\MSVCP140_1.dll',
    'BINARY'),
   ('setuptools\\_vendor\\jaraco\\text\\Lorem ipsum.txt',
    'D:\\AAA STUDIA\\python '
@@ -284,401 +283,401 @@
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\certifi\\cacert.pem',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ar.qm',
+  ('PyQt6\\Qt6\\translations\\qt_help_kk.qm',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ar.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ka.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ka.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_da.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_da.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ja.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ja.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_ka.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ka.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_es.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_es.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_fi.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fi.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_pl.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_pl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_cs.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_cs.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_fa.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fa.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_en.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_en.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_gd.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_gd.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_sk.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_hr.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_hr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_nl.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_nl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_pt_BR.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_pt_BR.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_he.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_he.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_nn.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_nn.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_fr.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_es.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_es.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_da.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_da.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_nl.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_nl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_zh_TW.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_zh_TW.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_hu.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_hu.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_ko.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ko.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_pl.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_ru.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ru.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_sv.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sv.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_it.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_it.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_gl.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_gl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_fr.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_fr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_he.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_he.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_pt_PT.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pt_PT.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_nl.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_nl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_nn.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_nn.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_sl.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_sv.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sv.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_en.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_en.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_pt_BR.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_pt_BR.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_hu.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_hu.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_sv.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_sv.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_tr.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_tr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_sk.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_sk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_fr.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_kk.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_kk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_kk.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_kk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ja.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ja.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ca.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ca.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_pl.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_pl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_uk.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_uk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_sl.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sl.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_it.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_it.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_tr.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_tr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_zh_CN.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_zh_CN.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_zh_TW.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_zh_TW.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_hr.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_hr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_bg.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_bg.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_bg.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_bg.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ar.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ar.qm',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_kk.qm',
    'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_da.qm',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_da.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_kk.qm',
+  ('PyQt6\\Qt6\\translations\\qtbase_ar.qm',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_kk.qm',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ar.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ko.qm',
+  ('PyQt6\\Qt6\\translations\\qt_help_nn.qm',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ko.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_uk.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_uk.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ru.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ru.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_ca.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ca.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ru.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ru.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_de.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_de.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_lt.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lt.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_bg.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_bg.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_de.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_de.qm',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_nn.qm',
    'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_fa.qm',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fa.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_de.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_de.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_fi.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fi.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_hr.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_hr.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_lg.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_lg.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_lv.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lv.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_lg.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lg.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_gd.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_gd.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_cs.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_cs.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_ko.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ko.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_hu.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_hu.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_it.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_it.qm',
-   'DATA'),
   ('PyQt6\\Qt6\\translations\\qtbase_zh_CN.qm',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_zh_CN.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_uk.qm',
+  ('PyQt6\\Qt6\\translations\\qtbase_zh_TW.qm',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_uk.qm',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_zh_TW.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_lv.qm',
+  ('PyQt6\\Qt6\\translations\\qt_nl.qm',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_lv.qm',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_nl.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_zh_CN.qm',
+  ('PyQt6\\Qt6\\translations\\qtbase_fr.qm',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_zh_CN.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_ca.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ca.qm',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fr.qm',
    'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_gl.qm',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_gl.qm',
    'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_sk.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_sk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_tr.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_tr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_gd.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_gd.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_pl.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_pl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_kk.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_kk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ko.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ko.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_lv.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_lt.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lt.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_sk.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_lg.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_lg.qm',
+   'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_zh_TW.qm',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_zh_TW.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_zh_CN.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_zh_CN.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_lg.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_lg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_nn.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_nn.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_es.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_es.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_tr.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_tr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_en.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_en.qm',
    'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_ka.qm',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ka.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_es.qm',
+  ('PyQt6\\Qt6\\translations\\qt_help_zh_TW.qm',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_es.qm',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_zh_TW.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_pt_BR.qm',
+  ('PyQt6\\Qt6\\translations\\qt_help_hr.qm',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pt_BR.qm',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_hr.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_sk.qm',
+  ('PyQt6\\Qt6\\translations\\qtbase_bg.qm',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sk.qm',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_bg.qm',
    'DATA'),
-  ('PyQt6\\Qt6\\translations\\qtbase_nn.qm',
+  ('PyQt6\\Qt6\\translations\\qt_sl.qm',
    'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_nn.qm',
-   'DATA'),
-  ('PyQt6\\Qt6\\translations\\qt_help_ar.qm',
-   'D:\\AAA STUDIA\\python '
-   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ar.qm',
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sl.qm',
    'DATA'),
   ('PyQt6\\Qt6\\translations\\qtbase_en.qm',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_en.qm',
    'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_hu.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_hu.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_cs.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_cs.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_he.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_he.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_da.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_da.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_pl.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_uk.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_uk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_sv.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ko.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ko.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_gl.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_gl.qm',
+   'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_help_cs.qm',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_cs.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_es.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_es.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_de.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_de.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_bg.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_bg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ca.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ca.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_uk.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_uk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_pt_BR.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pt_BR.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_fr.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_fr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ca.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ca.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ru.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ru.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_hr.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_hr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_kk.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_kk.qm',
    'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_tr.qm',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_tr.qm',
    'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_zh_CN.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_zh_CN.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_de.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_de.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ka.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ka.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_hu.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_hu.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_it.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_it.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_it.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_it.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_gd.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_gd.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_sk.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_sv.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_sv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ko.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ko.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_he.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_he.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_fi.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fi.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_hr.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_hr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ar.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ar.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_da.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_da.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_de.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_de.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_ja.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_ja.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_nn.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_nn.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_fr.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_fr.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ca.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ca.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_en.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_en.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_pt_BR.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_pt_BR.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_es.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_es.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ja.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ja.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_pt_BR.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_pt_BR.qm',
+   'DATA'),
   ('PyQt6\\Qt6\\translations\\qt_help_ja.qm',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ja.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_nl.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_nl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_nl.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_nl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_uk.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_uk.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_cs.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_cs.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_lv.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_lv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_fa.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fa.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_it.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_it.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_pl.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_pl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_pt_PT.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_pt_PT.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_fi.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_fi.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ka.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ka.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_sl.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_sl.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_bg.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_bg.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ru.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ru.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_ru.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_ru.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qtbase_sv.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qtbase_sv.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_hu.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_hu.qm',
+   'DATA'),
+  ('PyQt6\\Qt6\\translations\\qt_help_ar.qm',
+   'D:\\AAA STUDIA\\python '
+   'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyQt6\\Qt6\\translations\\qt_help_ar.qm',
    'DATA'),
   ('base_library.zip',
    'D:\\AAA STUDIA\\python zadania\\Projekt\\build\\Weather\\base_library.zip',
@@ -686,7 +685,7 @@
  [],
  False,
  False,
- 1798550252,
+ 1798659354,
  [('runw.exe',
    'D:\\AAA STUDIA\\python '
    'zadania\\Projekt\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\runw.exe',

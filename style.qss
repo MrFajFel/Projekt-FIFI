@@ -158,3 +158,22 @@ QFrame#frameHumidity{
     );
     border-radius: 20px;
 }
+
+
+QLabel#favoritesLabel {
+    border: none;
+    min-width: 32px;
+    max-width: 32px;
+    min-height: 32px;
+    max-height: 32px;
+}
+
+
+/*
+style = f'QLabel#favoritesLabel {{border-image: url("Photos/emptyHeart.png");}} QLabel#favoritesLabel:hover {{border-image: url("Photos/Heart.png");}}'
+self.ui.favoritesLabel.setStyleSheet(style)
+
+
+style = f'QLabel#favoritesLabel {{border-image: url("Photos/Heart.png");}} QLabel#favoritesLabel:hover {{border-image: url("Photos/emptyHeart.png");}}'
+self.ui.favoritesLabel.setStyleSheet(style)
+ */
